@@ -27,7 +27,7 @@ The work runs in a loop, and the human stays in charge of every decision:
 
 The analyses and prompts stay private. What we can share, we publish here: specifications, measurement methods and small tools around SEO, Search Console and AI visibility. First repositories are on their way.
 
-Related work by the same team: [leak-atlas](https://github.com/blackcat-seo/leak-atlas) (the 2024 Google leak, verified attribute by attribute) and [google-dit-vs-leak](https://github.com/blackcat-seo/google-dit-vs-leak) at [BlackCat SEO](https://github.com/blackcat-seo).
+Related work by the same team: [leak-atlas](https://github.com/blackcat-seo/leak-atlas) (the 2024 Google leak, verified attribute by attribute), [google-dit-vs-leak](https://github.com/blackcat-seo/google-dit-vs-leak) and [seo-humanizer](https://github.com/blackcat-seo/seo-humanizer) (AI-writing tells, measured and SEO-safe) at [BlackCat SEO](https://github.com/blackcat-seo).
 
 ---
 
