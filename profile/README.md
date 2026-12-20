@@ -30,6 +30,7 @@ The analyses and prompts stay private. What we can share, we publish here: speci
 | Repository | What it is |
 |---|---|
 | [seo-md-spec](https://github.com/prediict/seo-md-spec) | An open format for SEO action briefs: one Markdown file, one change, ready for a person or an AI agent to execute and check. JSON schema, validator, examples for five CMS. |
+| [gsc-limits](https://github.com/prediict/gsc-limits) | Every documented limit of Search Console data with its Google source, and a tool that measures how much of your own export is hidden. [Try it](https://prediict.github.io/gsc-limits/) |
 
 Related work by the same team: [leak-atlas](https://github.com/blackcat-seo/leak-atlas) (the 2024 Google leak, verified attribute by attribute), [google-dit-vs-leak](https://github.com/blackcat-seo/google-dit-vs-leak) and [seo-humanizer](https://github.com/blackcat-seo/seo-humanizer) (AI-writing tells, measured and SEO-safe) at [BlackCat SEO](https://github.com/blackcat-seo).
 
